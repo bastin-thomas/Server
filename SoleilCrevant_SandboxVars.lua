@@ -1671,80 +1671,10 @@ SandboxVars = {
         skillsInfluence = 1,
         traitsInfluence = 1,
     },
-    LanternFix = {
-        PropaneLanternHeader = true,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        PropaneLanternColorRed = 0.5,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        PropaneLanternColorGreen = 0.5,
-        -- Min: 0.00 Max: 1.00 Default: 0.44
-        PropaneLanternColorBlue = 0.44,
-        -- Min: 2 Max: 14 Default: 7
-        PropaneLanternRadius = 7,
-        HurricaneLanternHeader = true,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        HurricaneLanternColorRed = 0.5,
-        -- Min: 0.00 Max: 1.00 Default: 0.40
-        HurricaneLanternColorGreen = 0.4,
-        -- Min: 0.00 Max: 1.00 Default: 0.33
-        HurricaneLanternColorBlue = 0.33,
-        -- Min: 2 Max: 14 Default: 7
-        HurricaneLanternRadius = 7,
-        ImprovisedLanternHeader = true,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        ImprovisedLanternColorRed = 0.5,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        ImprovisedLanternColorGreen = 0.5,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        ImprovisedLanternColorBlue = 0.5,
-        -- Min: 2 Max: 14 Default: 7
-        ImprovisedLanternRadius = 7,
-        FlashlightHeader = true,
-        FlashlightEnabled = true,
-        -- Min: 0.00 Max: 1.00 Default: 0.40
-        FlashlightColorRed = 0.4,
-        -- Min: 0.00 Max: 1.00 Default: 0.40
-        FlashlightColorGreen = 0.4,
-        -- Min: 0.00 Max: 1.00 Default: 0.40
-        FlashlightColorBlue = 0.4,
-        -- Min: 2 Max: 7 Default: 4
-        FlashlightRadius = 4,
-    },
     ForcedSync = {
         ForceSyncOnKey = true,
         ForceSyncOnWeaponHitCharacter = true,
         ForceSyncOnWeaponSwing = false,
-    },
-    Medicae = {
-        -- Min: 0.10 Max: 60.00 Default: 10.00
-        BLEED_BASE = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 0.35
-        BURN_PLASMA_BASE = 0.35,
-        -- Min: 0.00 Max: 1.00 Default: 0.04
-        REGEN_PER_TICK = 0.0198,
-        -- Min: 5.00 Max: 100.00 Default: 25.00
-        TRANSFUSION_RESTORE = 25.0,
-        -- Min: 1.00 Max: 40.00 Default: 12.00
-        DONATION_COST = 12.0,
-        -- Min: 0.00 Max: 0.50 Default: 0.00
-        HCT_REGEN_PER_TICK = 0.00231,
-        -- Min: 1.00 Max: 10.00 Default: 2.00
-        HCT_PILL_MULTIPLIER = 2.0,
-        -- Min: 5.00 Max: 60.00 Default: 25.00
-        SALINE_VOLUME = 25.0,
-        ALWAYS_SHOW_NUMBERS = false,
-        -- Min: 0.00 Max: 2.00 Default: 0.00
-        VACCINE_RARITY = 0.0,
-        DOWNED_GHOST = true,
-        -- Min: 0.00 Max: 5.00 Default: 0.19
-        STARVATION_PLASMA_BASE = 0.185,
-        -- Min: 0.00 Max: 5.00 Default: 0.37
-        DEHYDRATION_PLASMA_BASE = 0.37,
-        -- Min: 0.00 Max: 1.00 Default: 0.75
-        COOLER_PRESERVATION = 0.75,
-        -- Min: 0.00 Max: 1.00 Default: 0.50
-        BASAL_METABOLIC_SAVING = 0.5,
-        SYNCOPE_ENABLED = true,
     },
     HB = {
         PermanentCasings = true,
@@ -1869,21 +1799,6 @@ SandboxVars = {
         ConvertVanilla = false,
         RevertVanilla = false,
     },
-    KnoxAcoustics = {
-        VoiceLinkBeta = false,
-        -- Min: 1024 Max: 65535 Default: 24680
-        VoiceLinkPort = 24680,
-        ZombieHearing = false,
-        StationAdminOnly = false,
-        -- Min: 0 Max: 30 Default: 2
-        RangeWhisper = 2,
-        -- Min: 0 Max: 60 Default: 10
-        RangeNormal = 10,
-        -- Min: 0 Max: 120 Default: 30
-        RangeShout = 30,
-        RadioSim = 3,
-        KnoxVoip = 3,
-    },
     PZCrossbows = {
         -- Min: 0.00 Max: 1000.00 Default: 1.00
         LootSpawnMult = 0.0,
@@ -1966,6 +1881,7 @@ SandboxVars = {
         PlayerHealthInfection = true,
         PlayerStatsForAdmins = true,
         PlayerAutoAdminPowers = true,
+        RulebookAccept = false,
     },
     AegisTickets = {
         -- Min: 0 Max: 3600 Default: 120
