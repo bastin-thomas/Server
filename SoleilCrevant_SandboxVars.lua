@@ -1107,119 +1107,6 @@ SandboxVars = {
         -- Min: 0 Max: 10 Default: 0
         PistolAimingRequirement = 4,
     },
-    JSling = {
-        EnableSlingLoot = true,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        SlingLootMultiplier = 0.3,
-        EnableAccessoryLoot = true,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        AccessoryLootMultiplier = 0.3,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmyBunkerLockers = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmyBunkerStorage = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmyHangarOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceLockers = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceStorageGuns = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceStorageAmmunition = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceStorageArmor = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceStateOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PoliceStorageOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_Police_TruckBed = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmyStorageGuns = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmyStorageAmmunition = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmyStorageOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmySurplusBackpacks = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmySurplusOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmySurplusMisc = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_ArmySurplusTools = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_LockerArmyBedroom = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_LockerArmyBedroomHome = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreDisplayCase = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreShelf = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreAccessories = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreGuns = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreRifles = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreShotguns = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GunStoreBodyArmor = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_HuntingLockers = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_RangerLockers = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_RangerStorageGuns = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_RangerOutfit = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_SurvivalGear = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_SurvivalistTruckBed = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_HunterTruckBed = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_FirearmWeapons = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_GarageFirearms = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_CampingStoreGear = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_CampingStoreBackpacks = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_CampingLockers = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PawnShopGunsSpecial = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PawnShopKnives = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_PlankStashGun = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_MeleeWeapons = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_WardrobeRedneck = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_DrugLabGuns = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_SurvivorCache1_SurvivorCrate = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_SurvivorCache2_SurvivorCrate = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_Bag_WeaponBag = 1.0,
-        -- Min: 0.00 Max: 5.00 Default: 1.00
-        LootSource_Bag_SurvivorBag = 1.0,
-        EnableZombieSlings = false,
-        -- Min: 0 Max: 100 Default: 4
-        PoliceZombieSlingChance = 0,
-        -- Min: 0 Max: 100 Default: 8
-        MilitaryZombieSlingChance = 0,
-        -- Min: 0 Max: 100 Default: 2
-        MilitaryZombieFirearmChance = 1,
-    },
     MilitaryTents = {
         -- Min: 0.00 Max: 100.00 Default: 10.00
         LootSpawnPercent = 0.0,
@@ -1650,6 +1537,7 @@ SandboxVars = {
         AllowSuckyMcSuckfaceSpawns = false,
         AllowShitSpawns = false,
         AllowGreatScottSpawns = false,
+        AllowBBWspawns = true,
         AllowCloudSpawns = true,
         AllowEV6spawns = false,
         AllowTBCspawns = true,
@@ -1682,11 +1570,6 @@ SandboxVars = {
         CasingSounds = true,
         BanditsCasings = false,
         ManualRacking = false,
-    },
-    PDTags = {
-        IDSpawnType = 1,
-        IDNameType = 1,
-        AllowSpawnSelect = true,
     },
     Text = {
         DividerMusicNew = true,
