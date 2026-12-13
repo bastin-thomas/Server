@@ -1895,13 +1895,13 @@ SandboxVars = {
         Performance = true,
         Gearbox = true,
         Shifting = 1,
-        RoadBumps = true,
+        RoadBumps = false,
         MaintenanceOn = true,
         Electrical = true,
         FuelSeparation = true,
         -- Min: 0.00 Max: 5.00 Default: 1.00
         MaintenanceLoot = 1.0,
-        CrashInjuries = true,
+        CrashInjuries = false,
         CabinCold = true,
         HighBeams = true,
         VanillaFixes = true,
@@ -1941,9 +1941,9 @@ SandboxVars = {
         -- Min: 0.00 Max: 3.00 Default: 1.00
         MufflerEffects = 1.0,
         -- Min: 0.00 Max: 3.00 Default: 1.00
-        CrashInjuryMul = 1.0,
+        CrashInjuryMul = 0.25,
         -- Min: 0.00 Max: 3.00 Default: 1.00
-        CrashPartDamage = 1.0,
+        CrashPartDamage = 0.25,
         CrashVanillaInjuries = 1,
         -- Min: 0.00 Max: 2.00 Default: 1.00
         CabinColdStrength = 1.0,
@@ -1985,10 +1985,10 @@ SandboxVars = {
         GearboxStalling = true,
         CabinRain = true,
         EyeIrritation = true,
-        Seatbelts = true,
-        SeatbeltChime = true,
+        Seatbelts = false,
+        SeatbeltChime = false,
         -- Min: 1.00 Max: 3.00 Default: 1.50
-        CrashUnbeltedMul = 1.5,
+        CrashUnbeltedMul = 1.0,
         CrashCanKill = false,
         CrashLeaks = true,
     },
