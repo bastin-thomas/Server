@@ -1941,9 +1941,9 @@ SandboxVars = {
         -- Min: 0.00 Max: 3.00 Default: 1.00
         MufflerEffects = 1.0,
         -- Min: 0.00 Max: 3.00 Default: 1.00
-        CrashInjuryMul = 0.25,
+        CrashInjuryMul = 0.5,
         -- Min: 0.00 Max: 3.00 Default: 1.00
-        CrashPartDamage = 0.25,
+        CrashPartDamage = 0.5,
         CrashVanillaInjuries = 1,
         -- Min: 0.00 Max: 2.00 Default: 1.00
         CabinColdStrength = 1.0,
