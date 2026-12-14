@@ -1867,9 +1867,9 @@ SandboxVars = {
     ProjectDirtroad = {
         EnableVehicleTraffic = true,
         -- Min: 0.01 Max: 100.00 Default: 1.00
-        WearRate = 1.0,
+        WearRate = 0.5,
         -- Min: 0.00 Max: 100.00 Default: 1.00
-        ErosionRate = 1.0,
+        ErosionRate = 0.5,
         -- Min: 0.00 Max: 20.00 Default: 2.00
         MinimumVehicleSpeed = 2.0,
         MonorailsSupport = false,
