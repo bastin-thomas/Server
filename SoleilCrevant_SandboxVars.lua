@@ -486,7 +486,7 @@ SandboxVars = {
     -- 5 = High
     CarSpawnRate = 3,
     -- General engine loudness to zombies. Min: 0.00 Max: 100.00 Default: 1.00
-    ZombieAttractionMultiplier = 1.5,
+    ZombieAttractionMultiplier = 1.0,
     -- Whether found vehicles are locked, need keys to start etc.
     VehicleEasyUse = false,
     -- How full the gas tank of discovered vehicles will be. Default = Low
@@ -936,7 +936,7 @@ SandboxVars = {
         -- The distance a zombie will try to walk towards the last sound it heard. Min: 10 Max: 1000 Default: 100
         FollowSoundDistance = 300,
         -- The size of groups real zombies form when idle. 0 means zombies don't form groups. Groups don't form inside buildings or forest zones. Min: 0 Max: 1000 Default: 20
-        RallyGroupSize = 20,
+        RallyGroupSize = 10,
         -- The amount, as a percentage, that zombie groups can vary in size from the default (both larger and smaller).   For example, at 50% variance with a default group size of 20, groups will vary in size from 10-30. Min: 0 Max: 100 Default: 50
         RallyGroupSizeVariance = 50,
         -- The distance real zombies travel to form groups when idle. Min: 5 Max: 50 Default: 20
@@ -944,7 +944,7 @@ SandboxVars = {
         -- The distance between zombie groups. Min: 5 Max: 25 Default: 15
         RallyGroupSeparation = 15,
         -- How close members of a zombie group stay to the group's "leader". Min: 1 Max: 10 Default: 3
-        RallyGroupRadius = 3,
+        RallyGroupRadius = 4,
         -- Controls the maximum number of zombies tracked before cleanup occurs. 0 means zombies will not be cleaned up. The default value (300) is strongly recommended. Increasing this value or setting to 0 may cause severe performance problems. For troubleshooting and bug-report purposes, please reproduce any issue with the default setting before submitting a report. Min: 0 Max: 5000 Default: 300
         ZombiesCountBeforeDelete = 0,
     },
@@ -1873,8 +1873,8 @@ SandboxVars = {
         -- Min: 0.00 Max: 20.00 Default: 2.00
         MinimumVehicleSpeed = 2.0,
         MonorailsSupport = false,
-        ClearBushesWithVehicles = true,
-        ClearGrassWithVehicles = true,
+        ClearBushesWithVehicles = false,
+        ClearGrassWithVehicles = false,
         EnableFootTraffic = false,
         EnableZombieTraffic = false,
         EnableAnimalTraffic = false,
