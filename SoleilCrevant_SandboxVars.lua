@@ -1874,8 +1874,8 @@ SandboxVars = {
         MinimumVehicleSpeed = 2.0,
         MonorailsSupport = false,
         ClearBushesWithVehicles = true,
-        ClearGrassWithVehicles = false,
-        EnableFootTraffic = true,
+        ClearGrassWithVehicles = true,
+        EnableFootTraffic = false,
         EnableZombieTraffic = false,
         EnableAnimalTraffic = false,
         -- Min: 0.01 Max: 100.00 Default: 1.00
