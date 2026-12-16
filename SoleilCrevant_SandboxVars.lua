@@ -1789,9 +1789,9 @@ SandboxVars = {
         -- Min: 1 Max: 100 Default: 100
         RecoveryPercentage = 100,
         -- Min: 0.00 Max: 1000.00 Default: 1.00
-        TranscribeSpeed = 1.0,
+        TranscribeSpeed = 5.0,
         -- Min: 0.00 Max: 1000.00 Default: 1.00
-        ReadTimeSpeed = 1.0,
+        ReadTimeSpeed = 5.0,
         -- Min: 0.00 Max: 1.00 Default: 0.00
         IlliterateSpeedMultiplier = 1.0,
         RecoverProfessionAndTraitsBonuses = false,
