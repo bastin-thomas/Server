@@ -1077,9 +1077,9 @@ SandboxVars = {
         -- Min: 0.02 Max: 1000.00 Default: 24.00
         BatteryDrainRate = 12.0,
         -- Min: 9 Max: 500 Default: 35
-        AudioMaxRadius = 35,
+        AudioMaxRadius = 50,
         -- Min: 9 Max: 200 Default: 105
-        ZombieAttractionRadius = 35,
+        ZombieAttractionRadius = 50,
         Disassembly = true,
         ZomboidOST = true,
         ConvertVanillaCDsAndCDPlayers = true,
@@ -1956,12 +1956,12 @@ SandboxVars = {
         -- Min: 20.00 Max: 300.00 Default: 75.00
         RoadkillZombieMass = 75.0,
         Preset = 2,
-        BrakeFade = true,
-        WheelLock = true,
+        BrakeFade = false,
+        WheelLock = false,
         EngineBraking = true,
         CoastFix = true,
-        TirePull = true,
-        Aquaplaning = true,
+        TirePull = false,
+        Aquaplaning = false,
         -- Min: 0.00 Max: 0.50 Default: 0.15
         MinForce = 0.15,
         TractionControl = true,
@@ -1975,7 +1975,7 @@ SandboxVars = {
         RoadkillZombies = true,
         PlantDrag = true,
         PerformanceTraction = true,
-        PerformanceLoad = true,
+        PerformanceLoad = false,
         MisfuelSeverity = 2,
         MisfuelDamage = true,
         -- Min: 0 Max: 20 Default: 3
