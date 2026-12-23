@@ -2055,7 +2055,7 @@ SandboxVars = {
         -- Min: 20 Max: 20000 Default: 4000
         MaxTireTracks = 4000,
         -- Min: 20 Max: 20000 Default: 1500
-        TireTrackSoftLimit = 1500,
+        TireTrackSoftLimit = 4000,
         BloodyTireTracks = true,
         -- Min: 0.40 Max: 40.00 Default: 2.00
         BloodyTireTrackTiles = 2.0,
