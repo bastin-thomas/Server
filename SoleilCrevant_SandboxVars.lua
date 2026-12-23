@@ -66,7 +66,7 @@ SandboxVars = {
     -- 11 = November
     -- 12 = December
     StartMonth = 7,
-    -- Day of the month in which the games starts.
+    -- Day of the month in which the game starts.
     StartDay = 9,
     -- Hour of the day in which the game starts. Default = 9 AM
     -- 1 = 7 AM
@@ -1050,17 +1050,6 @@ SandboxVars = {
         -- Min: 10 Max: 120 Default: 25
         QuitDelaySeconds = 25,
     },
-    MinidoracatSafeSpawn = {
-        EnableGhostOnSpawn = true,
-        -- Min: 1 Max: 600 Default: 30
-        NormalGhostSeconds = 15,
-        -- Min: 0 Max: 20 Default: 0
-        NormalGhostLimit = 0,
-        -- Min: 1 Max: 1440 Default: 60
-        NormalGhostWindowMinutes = 60,
-        -- Min: 1 Max: 600 Default: 60
-        NewStartSeconds = 15,
-    },
     TOC = {
         -- Min: 1 Max: 10 Default: 1
         CicatrizationSpeed = 1,
@@ -1370,10 +1359,6 @@ SandboxVars = {
         skateboardRunSpeedMultiplier = 2.5,
         skateboardImmersive = true,
     },
-    InteractiveTailoring = {
-        -- Min: 0 Max: 9999 Default: 12
-        BonusXP = 12,
-    },
     ColdWinters = {
         EnableBlizzards = true,
         GeneratorFailures = false,
@@ -1666,6 +1651,11 @@ SandboxVars = {
         ComfortPositive = false,
         ComfortNoImpact = false,
     },
+    LSS3 = {
+        NeedOwner = false,
+        -- Min: 0 Max: 100 Default: 0
+        MaxPerPlayer = 0,
+    },
     Debug = {
         MoodlePriority = false,
         Expressions = false,
@@ -1765,6 +1755,14 @@ SandboxVars = {
         PlayerStatsForAdmins = true,
         PlayerAutoAdminPowers = true,
         RulebookAccept = false,
+        PlayerPageStats = true,
+        PlayerPageHealth = true,
+        PlayerPageSafehouse = true,
+        PlayerPageVehicles = true,
+        PlayerPageClaim = true,
+        PlayerPageTickets = true,
+        PlayerPagePolls = true,
+        PlayerPageRulebook = true,
     },
     AegisTickets = {
         -- Min: 0 Max: 3600 Default: 120
@@ -1784,6 +1782,23 @@ SandboxVars = {
         -- Min: 1 Max: 365 Default: 30
         ArchiveDays = 30,
         ToastNormal = false,
+    },
+    AegisChat = {
+        Enabled = true,
+        -- Min: 1 Max: 200 Default: 20
+        SayRange = 20,
+        -- Min: 1 Max: 300 Default: 60
+        ShoutRange = 60,
+        Whisper = true,
+        -- Min: 1 Max: 50 Default: 3
+        WhisperRange = 3,
+        -- Min: 1 Max: 100 Default: 8
+        WhisperHintRange = 8,
+        -- Min: 1 Max: 1000 Default: 200
+        MaxLength = 200,
+        -- Min: 0 Max: 600 Default: 3
+        Cooldown = 3,
+        WordList = "",
     },
     SkillRecoveryJournal = {
         -- Min: 1 Max: 100 Default: 100
@@ -1992,17 +2007,155 @@ SandboxVars = {
         CrashCanKill = false,
         CrashLeaks = true,
     },
-    Footprints = {
-        -- Min: 60 Max: 4320 Default: 1440
-        BaseLifespan = 1440,
-        -- Min: 25 Max: 400 Default: 150
-        MaxFootprints = 150,
-        ZombieFootprints = true,
-        RevealOnLook = true,
-        WeatherErosion = true,
-    },
     ZomVisFix = {
         AffectZombieVision = true,
         HardMode = false,
+    },
+    BetterFireExtinguishers = {
+        -- Min: 1 Max: 10 Default: 2
+        SprayDurationMultiplier = 2,
+    },
+    GarageWorks = {
+        -- Min: 0.50 Max: 2.60 Default: 2.50
+        ItemSlotWeight = 2.5,
+        -- Min: 1 Max: 168 Default: 12
+        BatteryChargeHours = 12,
+        -- Min: 0.00 Max: 1.00 Default: 0.05
+        ChargerFuelPerHour = 0.05,
+    },
+    ImmersiveSnow = {
+        FootprintsFrom = 1,
+        TireTracks = true,
+        LowEndMode = false,
+        -- Min: 0.50 Max: 168.00 Default: 6.00
+        FootprintHours = 6.0,
+        -- Min: 0.50 Max: 168.00 Default: 6.00
+        ZombieFootprintHours = 6.0,
+        -- Min: 0.00 Max: 50.00 Default: 8.00
+        SnowfallCoverRate = 8.0,
+        -- Min: 10 Max: 10000 Default: 2000
+        MaxFootprints = 2000,
+        -- Min: 5 Max: 60 Default: 25
+        ZombieRadius = 25,
+        AnimalTracks = true,
+        -- Min: 0.50 Max: 168.00 Default: 12.00
+        AnimalTrackHours = 12.0,
+        -- Min: 10 Max: 10000 Default: 1000
+        MaxAnimalTracks = 1000,
+        -- Min: 5 Max: 60 Default: 25
+        AnimalTrackRadius = 25,
+        BarefootPrints = true,
+        BloodyFootprints = true,
+        -- Min: 1 Max: 40 Default: 8
+        BloodyFootprintSteps = 8,
+        BloodyFootprintsNoSnow = true,
+        BloodOnSnow = true,
+        -- Min: 0.50 Max: 168.00 Default: 12.00
+        TireTrackHours = 12.0,
+        -- Min: 20 Max: 20000 Default: 4000
+        MaxTireTracks = 4000,
+        -- Min: 20 Max: 20000 Default: 1500
+        TireTrackSoftLimit = 1500,
+        BloodyTireTracks = true,
+        -- Min: 0.40 Max: 40.00 Default: 2.00
+        BloodyTireTrackTiles = 2.0,
+        VehicleSnow = true,
+        -- Min: 0.25 Max: 24.00 Default: 2.00
+        VehicleSnowHours = 2.0,
+        VehicleSnowIce = true,
+        CharSnow = true,
+        -- Min: 0.10 Max: 24.00 Default: 3.00
+        CharSnowHours = 3.0,
+        -- Min: 0.10 Max: 2.00 Default: 1.50
+        CharSnowMax = 1.5,
+        -- Min: 0.10 Max: 24.00 Default: 1.25
+        CharSnowMeltHours = 1.25,
+        -- Min: 0.10 Max: 24.00 Default: 0.50
+        CharSnowIndoorMeltHours = 0.5,
+        -- Min: 1.00 Max: 500.00 Default: 50.00
+        CharSnowBodyMeltHours = 50.0,
+        -- Min: 0.10 Max: 48.00 Default: 3.00
+        CharSnowRainMeltHours = 3.0,
+        CharItemSnow = true,
+        DarkSnow = false,
+        ZombieSnow = true,
+        -- Min: 0.10 Max: 24.00 Default: 0.50
+        ZombieSnowHours = 0.5,
+        CorpseKeepSnow = false,
+        ColdCorpses = true,
+        SnowWetness = true,
+        -- Min: 0.00 Max: 5.00 Default: 1.00
+        SnowWetnessRate = 1.0,
+        CarriedSnow = true,
+        -- Min: 1 Max: 10 Default: 3
+        CarriedSnowSteps = 3,
+        -- Min: 0.40 Max: 20.00 Default: 3.20
+        CarriedSnowTireTiles = 3.2,
+        -- Min: 0.10 Max: 48.00 Default: 2.00
+        CarriedSnowHours = 2.0,
+        -- Min: 0.02 Max: 24.00 Default: 0.25
+        CarriedSnowMeltHours = 0.25,
+        Breath = true,
+        -- Min: -20.00 Max: 15.00 Default: 7.00
+        BreathMaxTemp = 7.0,
+        -- Min: -40.00 Max: 0.00 Default: -20.00
+        BreathFullTemp = -20.0,
+        -- Min: 0.10 Max: 1.00 Default: 0.85
+        BreathOpacity = 0.85,
+        VehicleHoodMelt = true,
+        -- Min: 0.10 Max: 24.00 Default: 1.00
+        VehicleHoodMeltHours = 1.0,
+        SnowKick = true,
+        -- Min: 0.00 Max: 3.00 Default: 0.40
+        SnowKickRun = 0.4,
+        -- Min: 0.00 Max: 5.00 Default: 1.30
+        SnowKickSprint = 1.3,
+        SnowKickFalls = true,
+        -- Min: 0.10 Max: 3.00 Default: 1.00
+        SnowKickFallAmount = 1.0,
+        SnowKickWheels = true,
+        -- Min: 0.10 Max: 3.00 Default: 0.80
+        SnowKickWheelAmount = 0.8,
+        FrostScreen = true,
+        -- Min: 0.10 Max: 1.00 Default: 0.80
+        FrostScreenOpacity = 0.8,
+        -- Min: 1 Max: 4 Default: 1
+        FrostScreenFromLevel = 1,
+        -- Min: 1.00 Max: 120.00 Default: 12.00
+        FrostScreenComeSeconds = 12.0,
+        -- Min: 1.00 Max: 300.00 Default: 30.00
+        FrostScreenGoSeconds = 30.0,
+        FrostScreenShiver = true,
+        -- Min: 1 Max: 4 Default: 2
+        FrostScreenShiverLevel = 2,
+        VehicleFrost = true,
+        -- Min: 0.25 Max: 24.00 Default: 3.00
+        VehicleFrostHours = 3.0,
+        -- Min: 1.00 Max: 120.00 Default: 10.00
+        VehicleFrostHeaterMinutes = 10.0,
+        -- Min: 0.25 Max: 24.00 Default: 2.50
+        VehicleFrostMeltHours = 2.5,
+        DriftingSnow = true,
+        -- Min: 5.00 Max: 100.00 Default: 25.00
+        DriftingSnowWind = 25.0,
+        -- Min: 0.10 Max: 3.00 Default: 1.00
+        DriftingSnowAmount = 1.0,
+        FireThaw = true,
+        -- Min: 0.25 Max: 24.00 Default: 2.00
+        FireThawHours = 2.0,
+        TrampledPaths = true,
+        -- Min: 3 Max: 100 Default: 12
+        TrampledPathSteps = 12,
+        -- Min: 1.00 Max: 336.00 Default: 48.00
+        TrampledPathHours = 48.0,
+        -- Min: 5 Max: 100 Default: 35
+        SnowDepth = 35,
+        SnowSlowdown = true,
+        -- Min: 0.00 Max: 48.00 Default: 3.00
+        RainWashHours = 3.0,
+        -- Min: 0 Max: 200 Default: 100
+        SnowThickness3D = 100,
+        Snow3DGround = true,
+        Snow3DVehicles = true,
     },
 }
