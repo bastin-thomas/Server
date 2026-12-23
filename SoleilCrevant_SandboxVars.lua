@@ -2061,7 +2061,7 @@ SandboxVars = {
         BloodyTireTrackTiles = 2.0,
         VehicleSnow = true,
         -- Min: 0.25 Max: 24.00 Default: 2.00
-        VehicleSnowHours = 2.0,
+        VehicleSnowHours = 12.0,
         VehicleSnowIce = true,
         CharSnow = true,
         -- Min: 0.10 Max: 24.00 Default: 3.00
@@ -2130,11 +2130,11 @@ SandboxVars = {
         FrostScreenShiverLevel = 2,
         VehicleFrost = true,
         -- Min: 0.25 Max: 24.00 Default: 3.00
-        VehicleFrostHours = 3.0,
+        VehicleFrostHours = 12.0,
         -- Min: 1.00 Max: 120.00 Default: 10.00
         VehicleFrostHeaterMinutes = 10.0,
         -- Min: 0.25 Max: 24.00 Default: 2.50
-        VehicleFrostMeltHours = 2.5,
+        VehicleFrostMeltHours = 6,
         DriftingSnow = true,
         -- Min: 5.00 Max: 100.00 Default: 25.00
         DriftingSnowWind = 25.0,
