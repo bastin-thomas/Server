@@ -1784,7 +1784,7 @@ SandboxVars = {
         ToastNormal = false,
     },
     AegisChat = {
-        Enabled = true,
+        Enabled = false,
         -- Min: 1 Max: 200 Default: 20
         SayRange = 20,
         -- Min: 1 Max: 300 Default: 60
@@ -2019,7 +2019,7 @@ SandboxVars = {
         -- Min: 0.50 Max: 2.60 Default: 2.50
         ItemSlotWeight = 2.5,
         -- Min: 1 Max: 168 Default: 12
-        BatteryChargeHours = 12,
+        BatteryChargeHours = 24,
         -- Min: 0.00 Max: 1.00 Default: 0.05
         ChargerFuelPerHour = 0.05,
     },
@@ -2051,7 +2051,7 @@ SandboxVars = {
         BloodyFootprintsNoSnow = true,
         BloodOnSnow = true,
         -- Min: 0.50 Max: 168.00 Default: 12.00
-        TireTrackHours = 12.0,
+        TireTrackHours = 24.0,
         -- Min: 20 Max: 20000 Default: 4000
         MaxTireTracks = 4000,
         -- Min: 20 Max: 20000 Default: 1500
@@ -2118,9 +2118,9 @@ SandboxVars = {
         SnowKickWheelAmount = 0.8,
         FrostScreen = true,
         -- Min: 0.10 Max: 1.00 Default: 0.80
-        FrostScreenOpacity = 0.8,
+        FrostScreenOpacity = 0.75,
         -- Min: 1 Max: 4 Default: 1
-        FrostScreenFromLevel = 1,
+        FrostScreenFromLevel = 2,
         -- Min: 1.00 Max: 120.00 Default: 12.00
         FrostScreenComeSeconds = 12.0,
         -- Min: 1.00 Max: 300.00 Default: 30.00
