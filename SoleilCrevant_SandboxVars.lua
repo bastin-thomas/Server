@@ -1945,7 +1945,7 @@ SandboxVars = {
         -- Min: 0.10 Max: 5.00 Default: 1.00
         MaintenanceWear = 1.0,
         -- Min: 0.00 Max: 3.00 Default: 1.00
-        CoolantFreeze = 1.0,
+        CoolantFreeze = 0.0,
         -- Min: 0.00 Max: 5.00 Default: 1.00
         BatteryDrain = 1.0,
         -- Min: 0.10 Max: 5.00 Default: 1.00
